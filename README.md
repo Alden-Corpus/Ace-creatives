@@ -1,6 +1,6 @@
 # AE Creative — AI Ad Portfolio
 
-**Live site:** https://corpuzalden125.github.io/ace-creatives/
+**Live site:** https://alden-corpus.github.io/Ace-creatives/
 
 A static portfolio site (HTML + CSS + JS, no build step) hosted free on **GitHub Pages**.
 The videos play straight from Google Drive, so the repo stays small.
