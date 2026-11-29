@@ -105,7 +105,9 @@
         <label class="mono">Name<input name="name" required /></label>
         <label class="mono">Email<input name="email" type="email" required /></label>
         <label class="mono">Message<textarea name="message" rows="5" required></textarea></label>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <button class="btn btn-accent" type="submit">Send <span>→</span></button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
     </section>
   </main>

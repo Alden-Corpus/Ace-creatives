@@ -161,6 +161,12 @@ img { display: block; max-width: 100%; }
 .form input, .form textarea { background: #0b0b0b; border: 1px solid var(--line); border-radius: 12px; padding: 14px; color: var(--text); font: 15px var(--sans); resize: vertical; text-transform: none; letter-spacing: 0; }
 .form input:focus, .form textarea:focus { outline: none; border-color: var(--accent); }
 .form .btn { justify-self: start; }
+.form .btn:disabled { opacity: .6; cursor: wait; transform: none; }
+.form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-status { font-size: 14px; color: var(--muted); min-height: 1.4em; }
+.form-status.ok { color: #7fe0a6; }
+.form-status.err { color: #ff9b9b; }
+.form-status a { color: var(--accent-2); text-decoration: underline; }
 
 .footer { text-align: center; padding: 40px 5vw 60px; border-top: 1px solid var(--line); }
 

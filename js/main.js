@@ -113,13 +113,31 @@
   $("#modalClose").addEventListener("click", close);
   modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
 
-  /* ---------- Contact form (opens the visitor's email app) ---------- */
-  $("#contactForm").addEventListener("submit", (e) => {
+  /* ---------- Contact form (delivered to S.email via FormSubmit) ---------- */
+  const form = $("#contactForm"), status = $("#formStatus"), sendBtn = form.querySelector("button[type=submit]");
+  const setStatus = (html, kind) => { status.innerHTML = html; status.className = "form-status " + (kind || ""); };
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const f = new FormData(e.target);
-    const subject = encodeURIComponent(`Project inquiry from ${f.get("name")}`);
-    const bodyTxt = encodeURIComponent(`${f.get("message")}\n\n— ${f.get("name")} (${f.get("email")})`);
-    window.location.href = `mailto:${S.email}?subject=${subject}&body=${bodyTxt}`;
+    const f = new FormData(form);
+    if (f.get("_honey")) return; // spam bot
+    const name = f.get("name"), from = f.get("email"), message = f.get("message");
+    const fallback = `mailto:${S.email}?subject=${encodeURIComponent(`Project inquiry from ${name}`)}&body=${encodeURIComponent(`${message}\n\n— ${name} (${from})`)}`;
+    sendBtn.disabled = true; setStatus("Sending…");
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${S.email}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ name, email: from, message, _subject: `New project inquiry from ${name}`, _replyto: from, _template: "table" }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) !== "true") throw new Error(data.message || res.statusText);
+      form.reset();
+      setStatus("Thanks! Your message was sent — I'll reply within 24 hours.", "ok");
+    } catch (err) {
+      setStatus(`Sorry, that didn't go through. Please email me directly at <a href="${fallback}">${esc(S.email)}</a>${S.whatsapp ? " or message me on WhatsApp" : ""}.`, "err");
+    } finally {
+      sendBtn.disabled = false;
+    }
   });
 
   /* ---------- Reveal + active nav ---------- */
