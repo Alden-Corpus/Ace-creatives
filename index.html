@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AE Creative | Alden Corpus — AI Ads Built to Hook, Hold & Convert</title>
+  <meta name="description" content="AI UGC, VSLs, 3D animated ads, AI dramas and song ads for online brands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Saira:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/logo-mark.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#home" class="logo" aria-label="AE Creative — home"><img src="assets/logo.webp" alt="AE Creative" class="logo-img" /></a>
+    <nav class="nav-links">
+      <a href="#results">Results</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-light btn-sm">Let's Work Together</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="streaks" aria-hidden="true"></div>
+      <div class="hero-stat left"><span class="num" id="statSamples">0</span><span class="mono">Ad samples</span></div>
+      <div class="hero-stat right"><span class="num" id="statFormats">0</span><span class="mono">Ad formats</span></div>
+
+      <h1 class="display">AI Ads Built to<br /><em>Hook, Hold &amp; Convert.</em></h1>
+      <p class="mono kicker">AI UGC · VSLs · 3D animation · AI films — made for online brands, fast.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-accent">Let's Work Together <span>→</span></a>
+        <a href="#work" class="btn btn-ghost">See My Work <span>→</span></a>
+      </div>
+      <p class="mono avail"><i class="dot"></i> Available for new projects</p>
+
+      <div class="hero-cards" id="heroCards"></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <!-- RESULTS -->
+    <section id="results" class="section">
+      <h2 class="display h2">Ads With <em>Real Results</em></h2>
+      <p class="mono sub">Real campaigns. Real numbers. Straight from Ads Manager.</p>
+      <div class="results" id="results-grid"></div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <h2 class="display h2">My <em>Best Work</em></h2>
+      <div class="chips" id="chips"></div>
+      <div id="rows"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="about-photo" id="aboutPhoto"><span class="initials">AC</span></div>
+      <div class="about-text">
+        <p class="mono eyebrow"><i class="dot"></i> About me</p>
+        <h2 class="display h2">Hi, I'm <em data-site="name">Alden</em>.</h2>
+        <p>I create scroll-stopping AI video ads for e-commerce and DTC brands — from UGC-style testimonials and
+          long-form VSLs to 3D animated stories, AI dramas and catchy song ads. Every creative is built around one
+          goal: grab attention in the first second and keep people watching until they buy.</p>
+        <p>I combine the latest AI video and voice tools with real editing craft, so you get more ad variations,
+          faster, without losing quality.</p>
+        <a href="#contact" class="btn btn-accent">Start a project <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+      <h2 class="display h2">How It <em>Works</em></h2>
+      <div class="steps">
+        <div class="step"><span class="mono n">01</span><h3>Send your brief</h3><p>Share your product, audience and the kind of ad you need.</p></div>
+        <div class="step"><span class="mono n">02</span><h3>I build the ad</h3><p>Script, hooks, AI visuals, voice and edit — all made for your brand.</p></div>
+        <div class="step"><span class="mono n">03</span><h3>You launch &amp; scale</h3><p>Get ready-to-run creatives and fresh variations to test.</p></div>
+      </div>
+      <div class="cta-band">
+        <div>
+          <h3 class="display">Need more winning ads?</h3>
+          <p>Tell me about your product and I'll show you what I can make.</p>
+        </div>
+        <a href="#contact" class="btn btn-accent">Let's Talk <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div>
+        <h2 class="display h2">Let's Make Your <em>Next Winning Ad</em></h2>
+        <ul class="contact-list mono">
+          <li><a id="emailLink" href="#"></a></li>
+          <li id="waItem"><a id="waLink" href="#" target="_blank" rel="noopener"></a></li>
+          <li class="muted">I usually reply within 24 hours</li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm">
+        <label class="mono">Name<input name="name" required /></label>
+        <label class="mono">Email<input name="email" type="email" required /></label>
+        <label class="mono">Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn btn-accent" type="submit">Send <span>→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer mono"><img src="assets/logo.webp" alt="AE Creative" class="footer-logo" />© <span id="year"></span> <span data-site="name">Alden Corpus</span> · AI Ad Creative</footer>
+
+  <a href="#contact" class="float-cta">💬 Let's Talk <span>→</span></a>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div class="modal-body" id="modalBody"></div>
+    <p class="modal-title mono" id="modalTitle"></p>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
