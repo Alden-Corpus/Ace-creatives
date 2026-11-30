@@ -1,4 +1,4 @@
-# AE Creative — AI Ad Portfolio
+# ACE Creatives — AI Ad Portfolio
 
 **Live site:** https://alden-corpus.github.io/Ace-creatives/
 
@@ -13,7 +13,7 @@ The videos play straight from Google Drive, so the repo stays small.
 | `css/style.css` | All styling (colors and fonts are at the top in `:root`) |
 | `js/data.js` | **Edit this one**: your name, email, WhatsApp, stats and every video |
 | `js/main.js` | Builds the cards, video player, filters |
-| `assets/logo.webp` | AE Creative logo (nav + footer) |
+| `assets/logo.webp` | ACE Creatives logo (nav + footer) |
 | `assets/logo-mark.png` | Browser-tab icon |
 | `assets/profile.webp` | Your photo in the About section |
 
