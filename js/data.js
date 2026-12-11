@@ -99,7 +99,6 @@ window.CATEGORIES = [
     items: [
       ["10HO11Ed5r0f8j3RjAqk0d9qVVT_x5Ylc", "The Model — Short Drama"],
       ["185bWaoS7dnY-W3RSWVy2PvJ2fntlafpE", "Tooter — The Toast"],
-      ["1bG1yKqQsRji17Def_T1FFf94ytZ_Mxhl", "Fora — AI Drama"],
       ["1yUt7vVeMVtrp7hK-US0kE6Jw1LeSEbky", "Fora — The Pool"],
       ["1fwdpN12jvQuuSOvIvnSKTiNHvVhCCtrs", "Fora — Episode 1 v2"],
       ["1XKVPFn_6RKZrfGwJVPMvaavDCnmkrg79", "Nuvel — Movie Concept 7"],
