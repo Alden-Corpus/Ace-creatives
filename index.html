@@ -123,7 +123,8 @@
     <p class="modal-title mono" id="modalTitle"></p>
   </div>
 
-  <script src="js/data.js"></script>
+  <!-- Load the video list fresh on every visit, so edits show without a hard refresh -->
+  <script>document.write('<script src="js/data.js?t=' + Date.now() + '"><\/script>');</script>
   <script src="js/main.js"></script>
 </body>
 </html>
