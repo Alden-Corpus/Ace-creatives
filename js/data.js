@@ -63,6 +63,8 @@ window.CATEGORIES = [
   {
     id: "vsl", title: "VSL & Sales Ads",
     items: [
+      ["1IorUbEdPnLPQvaGRwmbyoQc8RWcfjQa8", "DMQ — Concept 3"],
+      ["1Zv6H0WXUWvyKBvkZrfAjuPdOBcg7AAVv", "Resilia — Concept 374"],
       ["1ZBnBK7SvzIrx7wiTLW56OnYl9nYn5xXE", "Therapet — Concept 12"],
       ["1lnKhnxZtFrT_HkuT07maTP3SDOOitbrP", "Therapet — Sales Video"],
       ["1BxkRbhRM8T_fuWs1xW7X0F_AA78TlZWB", "Sovely — Hook 1, Ad 16"],
@@ -95,6 +97,8 @@ window.CATEGORIES = [
   {
     id: "drama", title: "AI Drama & Films",
     items: [
+      ["10HO11Ed5r0f8j3RjAqk0d9qVVT_x5Ylc", "The Model — Short Drama"],
+      ["185bWaoS7dnY-W3RSWVy2PvJ2fntlafpE", "Tooter — The Toast"],
       ["1bG1yKqQsRji17Def_T1FFf94ytZ_Mxhl", "Fora — AI Drama"],
       ["1yUt7vVeMVtrp7hK-US0kE6Jw1LeSEbky", "Fora — The Pool"],
       ["1fwdpN12jvQuuSOvIvnSKTiNHvVhCCtrs", "Fora — Episode 1 v2"],
@@ -108,6 +112,9 @@ window.CATEGORIES = [
   {
     id: "song", title: "AI Song Ads",
     items: [
+      ["19v-tCxTQCoRohGxAm-EQVjwTGCmxjp0s", "Pawmins — Hook 1"],
+      ["1vZ7BU-oiIiQGrReQkGxK3VZPybb9g1T9", "Fasciora — Concept 146"],
+      ["1aEGiZZEdKl1C1BTdkfHHUsSthZdO6UFz", "Fasciora — Concept 121"],
       ["11bm7MS3CUDcs5faLLrdq5-QjTEUCKwkG", "Hydrolabs — Song Ad"],
       ["11B_Ypn37dfsyjwliXQFujI08OnzyWzpc", "Selene — Concept 41"],
       ["1FoGuLX8CrUxLd9e_OFbcoGq3d378Q9mG", "Lymphoria — Ad 1"],
@@ -118,6 +125,7 @@ window.CATEGORIES = [
   {
     id: "commercial", title: "Commercial & Real Estate",
     items: [
+      ["1EW-fj29WVesipkS84TRSwR90Q2zeRu1v", "Alan & Co — Real Estate Ad"],
       ["1eePUf693xZuJaDClrnYj3AatoenddBpT", "Red Bull — Commercial Project"],
       ["1mJ1h2Wqlgs4v1GkEoTAgFrjR39bpBtJ5", "Luxury Property — Real Estate Edit"],
       ["1kGpBzpGTDIjmlaaUlsJWLNbcwmn6830F", "Luxury Place — Interior Design"],
@@ -145,7 +153,7 @@ window.CATEGORIES = [
 
 /* The three videos floating in the hero */
 window.HERO_VIDEOS = [
-  "1gmGObmoDfBGHGC7uQFpIp8dlFDHFSGY7",
-  "13C7MeWTyGCIhU4yo3lxi4E0csGe7jbRr",
+  "1EW-fj29WVesipkS84TRSwR90Q2zeRu1v",   // left:   Alan & Co — Real Estate Ad
+  "19v-tCxTQCoRohGxAm-EQVjwTGCmxjp0s",   // middle: Pawmins — Hook 1
   "1yUt7vVeMVtrp7hK-US0kE6Jw1LeSEbky",
 ];
